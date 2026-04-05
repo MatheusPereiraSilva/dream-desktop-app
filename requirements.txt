@@ -1,0 +1,9 @@
+PySide6
+faiss-cpu
+sentence-transformers
+huggingface-hub
+openai
+anthropic
+psutil
+cryptography
+rich
