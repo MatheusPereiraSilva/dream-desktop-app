@@ -12,7 +12,7 @@ This project explores a practical memory layer around an LLM:
 ## References
 
 - DOI: https://doi.org/10.5281/zenodo.18224436
-- Public overview: https://www.tabnews.com.br/MatheusDevMP/apresento-dream-uma-nova-arquitetura-para-memoria-em-sistemas-de-ia
+- Public overview: [my article](https://codebymp.com/blog/why-most-ai-memory-systems-are-fundamentally-broken)
 
 ## Status
 
